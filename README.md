@@ -14,7 +14,7 @@ Aqui você encontra informações sobre mim, minhas habilidades e alguns dos pro
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **HTML5**  
 - **CSS3**  
@@ -48,5 +48,6 @@ Aqui você encontra informações sobre mim, minhas habilidades e alguns dos pro
 - 🐙 GitHub: [@alicenascimentomatias-coder](https://github.com/alicenascimentomatias-coder)  
 
 ---
+
 
 📌 © 2025 - Alice Matias. Todos os direitos reservados.
